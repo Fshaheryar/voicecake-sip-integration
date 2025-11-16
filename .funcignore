@@ -1,0 +1,52 @@
+# Ignore development dependencies
+node_modules/
+.git/
+.vscode/
+.env*
+
+# Ignore build artifacts
+.next/
+dist/
+build/
+coverage/
+*.log
+*.tsbuildinfo
+
+# Ignore source maps and development files
+*.map
+*.d.ts.map
+
+# Ignore cache directories
+.cache/
+.parcel-cache/
+.turbo/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+*.swp
+*.swo
+*~
+
+# Ignore test files
+__tests__/
+*.test.*
+*.spec.*
+
+# Ignore documentation
+docs/
+README.md
+test 
+*.md
+
+# Ignore entire public folder from API deployments
+public/
+
+# Ignore large media files that shouldn't be in API
+*.mp3
+*.wav
+*.mp4
+*.mov
+*.avi
